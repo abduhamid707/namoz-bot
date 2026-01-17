@@ -1,0 +1,25 @@
+{
+  "name": "namoz-reja-bot",
+  "version": "1.0.0",
+  "description": "Qazo namozlar hisobi va rejalar boti",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "namoz",
+    "qazo",
+    "reja"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
